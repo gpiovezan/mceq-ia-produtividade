@@ -1,0 +1,26 @@
+N bruto = 500; excluidos = 0; N analisado = 500
+Mediana de ai_usage_hours (ponto de corte) = 1.26 h
+n Alta IA = 249; n Baixa IA = 251
+
+DESCRITIVA (hours_coding, h)
+              n  media    dp  mediana   iiq  minimo  maximo
+Alta IA   249.0   5.89  1.74     5.72  2.23    2.51   12.00
+Baixa IA  251.0   4.15  1.75     4.05  2.54    0.00    8.77
+Total     500.0   5.02  1.95     5.03  2.67    0.00   12.00
+
+PRESSUPOSTOS
+Shapiro-Wilk Alta IA: W = 0.9832; p = 0.0050
+Shapiro-Wilk Baixa IA: W = 0.9943; p = 0.4672
+Levene: F = 0.4103; p = 0.5221
+
+CONFIRMATORIO (H1: mu_Alta < mu_Baixa)
+Welch unilateral: t(498.00) = 11.137; p = 1.0000
+Decisao (alpha = 0.05): nao rejeita H0
+Mann-Whitney unilateral: U = 47081.0; p = 1.0000
+Diferenca (Alta - Baixa) = 1.737 h; IC95% bilateral = [1.431; 2.044]
+Limite superior unilateral 95% = 1.994 h
+d de Cohen = 0.996; IC95% = [0.810; 1.182]
+
+EXPLORATORIO (fora do protocolo)
+Welch bilateral: t = 11.137; p = 7.060e-26
+Spearman ai_usage_hours x hours_coding: rho = 0.515; p = 3.598e-35
